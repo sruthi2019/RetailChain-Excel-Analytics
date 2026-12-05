@@ -1,0 +1,501 @@
+Customer ID,Customer Name,Gender,Age,City,Region,Segment,Join Date
+C0001,Jessica Johnson,Female,52,Miami,South,Regular,10-Mar-2022
+C0002,Liam Wright,Male,52,Seattle,West,Regular,12-Apr-2023
+C0003,Anthony Miller,Male,50,Seattle,West,Premium,26-Oct-2023
+C0004,Linda Patel,Female,35,Los Angeles,West,Regular,17-Apr-2021
+C0005,Matthew Garcia,Male,32,New York,East,Regular,16-Feb-2020
+C0006,Nora Smith,Female,28,Miami,South,Regular,28-Oct-2019
+C0007,Kevin Anderson,Male,67,Houston,South,Regular,03-Mar-2021
+C0008,Aria Wright,Female,68,new york,East,Regular,22-Apr-2021
+C0009,Ananya Kim,Female,39,Seattle,West,Regular,26-Feb-2021
+C0010,Ava Wilson,Female,30,Houston,South,Premium,17-Feb-2021
+C0011,Grace Martin,Female,69,Minneapolis,North,Premium,21-Nov-2021
+C0012,Mia Clark,Female,44,Atlanta,South,Regular,16-Sep-2022
+C0013,Mia Johnson,Female,60,New York,East,Regular,14-May-2022
+C0014,James Wright,Male,44,New York,East,Regular,16-Aug-2022
+C0015,Michael Miller,Male,31,Denver,West,Regular,05-Jul-2023
+C0016,Luis Young,Male,40,Houston,South,Regular,08-Jan-2022
+C0017,Noah Patel,Male,33,SEATTLE,West,Premium,11-Oct-2023
+C0018,Michael Hill,Male,32,Chicago,North,Regular,18-Nov-2023
+C0019,Rahul Williams,Male,63,Chicago,North,Regular,06-Jun-2021
+C0020,Aria Lee,Female,65,New York,East,Regular,07-Nov-2021
+C0021,Mason Miller,Male,48,Seattle,West,New,22-Apr-2024
+C0022,  Jennifer Walker,Female,30,New York,East,New,16-Aug-2025
+C0023,ANANYA YOUNG ,Female,25,Minneapolis,North,Premium,21-Jan-2023
+C0024,David King,Male,63,Chicago,North,Premium,11-Dec-2021
+C0025,Arjun Hill,Male,47,Boston,East,Regular,07-Aug-2020
+C0026,Nora Garcia,Female,22,Houston,South,Regular,07-Feb-2021
+C0027,Chloe Moore,Female,70,New York,East,Premium,26-Feb-2020
+C0028,Hannah Thomas,Female,24,Houston,South,Regular,22-May-2019
+C0029,Rahul Lopez,Male,28,Miami,South,Regular,31-Jan-2023
+C0030,Aria Hall,Female,29,Philadelphia,East,New,09-Feb-2024
+C0031,Rahul Allen,Male,54,Los Angeles,West,Regular,29-Jul-2022
+C0032,Priya Clark,Female,36,Atlanta,South,Regular,05-Jan-2019
+C0033,Owen Martinez,Male,50,Chicago,North,Regular,30-Jan-2020
+C0034,Noah Hernandez,Male,49,Seattle,West,Regular,29-Mar-2019
+C0035,Daniel Hall,Male,32,Minneapolis,North,New,04-Feb-2025
+C0036,David Davis,Male,41,Los Angeles,West,Regular,19-May-2020
+C0037,Matthew Lee,Male,46,Atlanta,South,Regular,23-Nov-2022
+C0038,Ananya Johnson,Female,29,Chicago,North,Regular,23-Oct-2020
+C0039,Joshua Martin,Male,47,Denver,West,New,06-Dec-2024
+C0040,Ethan Baker,Male,33,Minneapolis,North,New,05-Jul-2025
+C0041,Luis Davis,Male,56,Los Angeles,West,New,07-Mar-2025
+C0042,Liam Lewis,Male,53,Philadelphia,East,Regular,22-Feb-2020
+C0043,Joshua Sharma,Male,57,New York,East,Regular,21-Oct-2019
+C0044,Grace Lewis,Female,27,New York,East,New,16-Dec-2024
+C0045,Olivia Mitchell,Female,19,Los Angeles,West,Premium,10-Oct-2020
+C0046,Ethan Young,Male,22,Los Angeles,West,New,15-Nov-2024
+C0047,Daniel Baker,Male,32,Seattle,West,Regular,18-Jun-2023
+C0048,Emily Hernandez,Female,32,Atlanta,South,Regular,27-Jun-2019
+C0049,Matthew Taylor,Male,25,New York,East,Regular,31-Jul-2023
+C0050,Arjun Lee,Male,40,Boston,East,Regular,24-Jun-2023
+C0051,Anthony Patel,Male,34,Denver,West,Regular,12-Nov-2021
+C0052,Maria Smith,Female,48,Detroit,North,New,26-Nov-2024
+C0053,Grace Patel,Female,55,Houston,South,Premium,02-Nov-2020
+C0054,Andrew Jackson,Male,70,Los Angeles,West,New,01-Jun-2025
+C0055,JASON SHARMA ,Male,34,Chicago,North,Regular,09-Sep-2019
+C0056,Liam Jones,Male,26,Detroit,North,New,17-Jan-2024
+C0057,Michael Smith,Male,20,Boston,East,Premium,25-Jul-2023
+C0058,Robert Hill,Male,70,Denver,West,Regular,25-Apr-2019
+C0059,GRACE MARTINEZ ,Female,60,Los Angeles,West,Premium,11-Mar-2021
+C0060, noah patel  ,Male,46,Chicago,North,New,07-Feb-2024
+C0061,Robert Williams,Male,23,Denver,West,Premium,03-Sep-2023
+C0062,Kevin Kim,Male,35,Chicago,North,Regular,01-Sep-2023
+C0063,  Ava Moore,Female,55,Minneapolis,North,Regular,07-Oct-2022
+C0064,Sarah Adams,Female,70,Seattle,West,Premium,22-May-2020
+C0065,Justin Allen,Male,35,Atlanta,South,Regular,10-Nov-2022
+C0066,Ashley Jackson,Female,23,Philadelphia,East,Regular,23-Apr-2019
+C0067,David Martinez,Male,43,Philadelphia,East,Premium,17-Jul-2021
+C0068,Ethan Smith,Male,34,New York,East,Regular,01-Jun-2020
+C0069,Kevin Nguyen,Male,37,Miami,South,Regular,14-Dec-2020
+C0070,Ethan Green,Male,63,New York,East,New,16-Jan-2025
+C0071,William Williams,Male,24,New York,East,Regular,28-Dec-2020
+C0072,Andrew Green,Male,55,los angeles,West,Regular,12-Oct-2023
+C0073,Grace Jones,Female,26,Houston,South,Regular,22-Sep-2022
+C0074,Sophia Scott,Female,39,Houston,South,New,07-Jul-2024
+C0075,Fatima Patel,Female,69,Atlanta,South,New,02-Mar-2025
+C0076,Ethan Campbell,Male,66,Seattle,West,New,19-Sep-2024
+C0077,Sarah Garcia,Female,59,Philadelphia,East,Regular,25-Mar-2022
+C0078,Ananya Rodriguez,Female,25,Minneapolis,North,New,05-Apr-2025
+C0079,Hannah Garcia,Female,30,Atlanta,South,Regular,21-May-2019
+C0080,Priya Lopez,Female,45,Miami,South,Regular,23-Jul-2020
+C0081,  Maria Martinez,Female,38,Los Angeles,West,New,10-Apr-2024
+C0082,Ananya Taylor,Female,70,Seattle,West,Regular,12-Jul-2020
+C0083,Daniel Adams,Male,38,Chicago,North,New,12-Aug-2024
+C0084,Matthew Campbell,Male,37,Minneapolis,North,New,10-May-2024
+C0085,Emily Green,Female,68,Chicago,North,Regular,10-Apr-2022
+C0086,David Johnson,Male,31,Miami,South,Regular,05-Feb-2022
+C0087,Lucas Sharma,Male,20,Minneapolis,North,New,24-Dec-2024
+C0088,Matthew Kim,Male,54,Atlanta,South,Premium,17-Jul-2020
+C0089,Anthony Taylor,Male,64,Boston,East,Premium,21-Feb-2023
+C0090,Arjun Hernandez,Male,20,ATLANTA,South,Regular,26-Sep-2021
+C0091,Rahul Martinez,Male,35,Philadelphia,East,Regular,29-Jul-2020
+C0092,Leah Rodriguez,Female,54,Los Angeles,West,New,13-Aug-2024
+C0093,Andrew Taylor,Male,68,Los Angeles,West,Regular,16-Feb-2019
+C0094,Joshua Nguyen,Male,50,Chicago,North,Regular,14-Feb-2023
+C0095,  Liam Adams,Male,56,Detroit,North,Regular,12-Jun-2020
+C0096,Robert Hill,Male,21,Seattle,West,Premium,14-Aug-2022
+C0097,Michael Smith,Male,65,minneapolis,North,Regular,24-Aug-2023
+C0098,Mary Wilson,Female,55,Atlanta,South,Regular,14-Feb-2021
+C0099,Mia Clark,Female,63,New York,East,Regular,18-Jan-2023
+C0100,James King,Male,49,Detroit,North,Premium,07-Mar-2019
+C0101,Owen Hernandez,Male,35,Detroit,North,Premium,13-Jun-2019
+C0102,jason garcia,Male,29,Seattle,West,Premium,16-Dec-2021
+C0103,Linda Allen,Female,19,New York,East,New,20-May-2025
+C0104,Ava Martinez,Female,54,Minneapolis,North,Regular,17-Feb-2020
+C0105,Mary Miller,Female,59,Atlanta,South,Premium,20-Dec-2020
+C0106,Rahul Adams,Male,61,Houston,South,New,01-Apr-2024
+C0107,Ella Baker,Female,29,Los Angeles,West,Regular,16-Apr-2020
+C0108,Michael Davis,Male,68,New York,East,Regular,02-Apr-2019
+C0109,Mary Martinez,Female,19,Los Angeles,West,Regular,22-Jun-2021
+C0110,Chloe Sharma,Female,61,los angeles,West,Premium,27-Nov-2023
+C0111,Noah Clark,Male,35,atlanta,South,Regular,26-Nov-2021
+C0112,Brandon Baker,Male,34,Houston,South,New,23-Jul-2025
+C0113,Robert King,Male,48,Atlanta,South,Regular,11-Jun-2020
+C0114,Joshua Wright,Male,70,Atlanta,South,Regular,29-Aug-2019
+C0115,Daniel Hall,Male,35,Denver,West,Regular,16-Sep-2021
+C0116,Ella Sharma,Female,66,Chicago,North,Premium,03-Feb-2023
+C0117,Aria Williams,Female,41,atlanta,South,Premium,03-Dec-2021
+C0118,Sophia Mitchell,Female,56,Houston,South,New,17-Feb-2024
+C0119,Ethan Wright,Male,23,Denver,West,New,10-Apr-2024
+C0120,Matthew Sharma,Male,49,Chicago,North,Premium,11-Aug-2020
+C0121,Kevin Anderson,Male,65,Los Angeles,West,Regular,22-Mar-2023
+C0122,Sarah Sharma,Female,44,Minneapolis,North,Regular,27-Nov-2023
+C0123,Ethan Johnson,Male,69,Chicago,North,Regular,25-May-2023
+C0124,Jennifer Clark,Female,29,los angeles,West,Regular,03-Oct-2020
+C0125,Grace Lee,Female,49,Seattle,West,Regular,26-Jul-2021
+C0126,Jason Young,Male,69,Atlanta,South,Regular,22-May-2019
+C0127,Maria Williams,Female,38,Seattle,West,Premium,07-May-2022
+C0128,  Zoe Lewis,Female,30,New York,East,Regular,01-Sep-2021
+C0129,  Justin Lewis,Male,32,MINNEAPOLIS,North,Premium,18-Apr-2019
+C0130,Grace Johnson,Female,39,Minneapolis,North,Premium,13-Dec-2019
+C0131,Kevin Adams,Male,42,Los Angeles,West,Regular,23-Aug-2019
+C0132,Michael Jackson,Male,29,New York,East,New,22-Feb-2024
+C0133,Jessica Scott,Female,32,Los Angeles,West,Regular,22-Sep-2019
+C0134,Mia Williams,Female,44,New York,East,New,05-Nov-2024
+C0135,Ava Johnson,Female,19,New York,East,New,01-May-2025
+C0136,Andrew Kim,Male,22,Boston,East,New,15-Jul-2025
+C0137,Nora Thomas,Female,25,LOS ANGELES,West,Premium,28-May-2022
+C0138,Omar Wright,Male,57,Houston,South,Regular,24-Jan-2020
+C0139,Nora King,Female,37,Miami,South,Premium,17-Feb-2023
+C0140,Jessica Lopez,Female,36,Los Angeles,West,New,18-Apr-2025
+C0141,Ashley Jones,Female,21,Seattle,West,Premium,28-Nov-2021
+C0142,Ava Nelson,Female,27,Philadelphia,East,Premium,24-Dec-2021
+C0143,Joshua Johnson,Male,58,Atlanta,South,Regular,14-Jan-2023
+C0144,Jason Rodriguez,Male,38,New York,East,New,01-Mar-2025
+C0145,Zoe Lee,Female,43,Los Angeles,West,New,18-Mar-2024
+C0146,Nora Martin,Female,66,Seattle,West,Regular,19-Aug-2023
+C0147,Ella Smith,Female,42,Seattle,West,Regular,09-Oct-2023
+C0148,Maria Sharma,Female,19,Houston,South,New,19-May-2025
+C0149,ashley patel,Female,62,Denver,West,Regular,18-Aug-2023
+C0150,Maria Scott,Female,38,los angeles,West,Regular,16-Sep-2022
+C0151,James Martin,Male,70,Atlanta,South,Regular,27-Oct-2020
+C0152,Joshua Hernandez,Male,49,New York,East,New,23-Jan-2025
+C0153,Chloe Wright,Female,54,los angeles,West,Regular,20-Dec-2022
+C0154,Ava Nelson,Female,59,Chicago,North,Premium,16-Jan-2021
+C0155,Ava Lopez,Female,55,Los Angeles,West,New,25-Mar-2025
+C0156,Aria Allen,Female,19,Philadelphia,East,Regular,31-May-2023
+C0157,Aria Green,Female,65,Houston,South,Regular,01-May-2021
+C0158,Luis Kim,Male,22,New York,East,Regular,11-May-2022
+C0159,isabel jones,Female,23,Seattle,West,Regular,29-Jan-2019
+C0160,Aria Wright,Female,23,Boston,East,Premium,04-Mar-2021
+C0161,  Leah Sharma,Female,26,seattle,West,New,24-Jan-2025
+C0162,Hannah Scott,Female,50,Denver,West,Premium,30-May-2019
+C0163,Justin Young,Male,54,Boston,East,Premium,09-Aug-2021
+C0164,MATTHEW GARCIA ,Male,53,Atlanta,South,Regular,06-Oct-2023
+C0165,Owen Walker,Male,31,Los Angeles,West,Regular,28-Apr-2020
+C0166,Sarah Brown,Female,61,Boston,East,Regular,27-Mar-2020
+C0167,Linda Wilson,Female,39,Los Angeles,West,Premium,07-Aug-2021
+C0168,OMAR BAKER ,Male,22,Detroit,North,Regular,30-Sep-2023
+C0169,Zoe Martin,Female,24,Seattle,West,New,19-May-2025
+C0170,Sarah Hill,Female,68,New York,East,Premium,11-Oct-2021
+C0171,grace williams,Female,29,Seattle,West,Regular,14-Mar-2020
+C0172,Sarah Hill,Female,43,Philadelphia,East,Premium,20-Nov-2021
+C0173,Matthew Martin,Male,41,Philadelphia,East,Regular,22-Oct-2021
+C0174,Grace Campbell,Female,63,Boston,East,Premium,05-Nov-2020
+C0175,Chloe Green,Female,66,los angeles,West,New,22-Jun-2024
+C0176,Sarah Smith,Female,44,New York,East,Regular,21-Apr-2022
+C0177,Brandon Nguyen,Male,21,Denver,West,Premium,04-Feb-2020
+C0178,Justin Wright,Male,59,Detroit,North,Regular,15-Jan-2020
+C0179,Luis Martin,Male,56,Atlanta,South,Regular,29-Nov-2022
+C0180,Liam Young,Male,70,Los Angeles,West,New,30-Jun-2025
+C0181,Anthony Kim,Male,39,Denver,West,Regular,06-Mar-2023
+C0182,Andrew Garcia,Male,31,Los Angeles,West,New,08-Apr-2024
+C0183,Aria Hernandez,Female,50,Philadelphia,East,Regular,06-Mar-2020
+C0184,OLIVIA WILLIAMS ,Female,52,New York,East,Regular,07-Oct-2021
+C0185,Ella Hall,Female,70,Denver,West,Regular,09-Aug-2020
+C0186,Noah Rodriguez,Male,63,Chicago,North,Regular,09-Feb-2023
+C0187,James Campbell,Male,58,Boston,East,Regular,25-Mar-2022
+C0188,James Williams,Male,65,Minneapolis,North,Premium,18-Oct-2019
+C0189,JASON JACKSON ,Male,56,Los Angeles,West,Regular,11-Dec-2020
+C0190,Mia Campbell,Female,37,Miami,South,Regular,10-Dec-2023
+C0191,Ananya Wright,Female,58,Philadelphia,East,Regular,24-May-2023
+C0192,William Lewis,Male,48,Boston,East,Regular,23-Apr-2020
+C0193,Omar Thomas,Male,60,Los Angeles,West,Regular,20-Aug-2019
+C0194,Lucas Nguyen,Male,50,Los Angeles,West,Premium,28-Mar-2021
+C0195,Linda Smith,Female,50,New York,East,Regular,19-Nov-2021
+C0196,Chloe Rodriguez,Female,54,Miami,South,Regular,14-Oct-2019
+C0197,Leah Rodriguez,Female,33,Detroit,North,Regular,20-Nov-2022
+C0198,Liam Thomas,Male,41,Philadelphia,East,Regular,19-Jun-2021
+C0199,Arjun Williams,Male,27,Los Angeles,West,Premium,24-Nov-2020
+C0200,zoe mitchell,Female,58,Philadelphia,East,Premium,29-Jun-2021
+C0201,  Arjun Kim,Male,20,ATLANTA,South,Regular,05-Oct-2023
+C0202,Michael Hill,Male,36,Chicago,North,New,24-Mar-2025
+C0203,Owen Moore,Male,48,Detroit,North,New,19-Mar-2024
+C0204,Arjun Jackson,Male,63,Detroit,North,Regular,04-Jun-2020
+C0205,Ananya Hall,Female,42,Atlanta,South,Regular,01-Dec-2022
+C0206,Isabel Nelson,Female,21,New York,East,Premium,29-Mar-2020
+C0207,Emma Hill,Female,53,Miami,South,Regular,29-Oct-2021
+C0208,Olivia Martinez,Female,56,Seattle,West,Regular,04-Aug-2021
+C0209,Grace Davis,Female,26,Atlanta,South,Regular,27-Aug-2022
+C0210,Ashley Campbell,Female,19,Philadelphia,East,Regular,28-Nov-2023
+C0211,Daniel Brown,Male,38,MINNEAPOLIS,North,New,30-Jul-2024
+C0212,Michael Martin,Male,46,Minneapolis,North,Regular,02-Jan-2022
+C0213, ava baker  ,Female,66,Philadelphia,East,New,23-Feb-2024
+C0214,Andrew Rodriguez,Male,20,Los Angeles,West,Regular,27-Jun-2023
+C0215,Jennifer Lewis,Female,40,Philadelphia,East,Regular,22-Nov-2023
+C0216, luis nelson  ,Male,59,Atlanta,South,Regular,13-Feb-2022
+C0217,Nora Patel,Female,48,New York,East,Regular,05-Feb-2019
+C0218,hannah wilson,Female,65,Houston,South,Premium,26-Aug-2022
+C0219,Rahul Campbell,Male,66,Chicago,North,Regular,15-Oct-2021
+C0220,HANNAH GARCIA ,Female,51,Seattle,West,New,29-May-2024
+C0221,  Olivia Rodriguez,Female,68,los angeles,West,Premium,09-Aug-2023
+C0222,Noah Clark,Male,31,Los Angeles,West,Regular,17-May-2022
+C0223,Brandon Patel,Male,25,Chicago,North,Premium,02-Jan-2023
+C0224,Grace Allen,Female,26,Minneapolis,North,New,14-Feb-2025
+C0225,Liam Lee,Male,26,Philadelphia,East,Regular,17-Jan-2019
+C0226,Noah Adams,Male,50,Atlanta,South,Regular,21-Dec-2020
+C0227,Mary Smith,Female,27,Denver,West,Regular,12-Jun-2022
+C0228,Linda Martinez,Female,29,New York,East,Regular,21-Mar-2020
+C0229,Arjun Rodriguez,Male,39,Denver,West,Premium,21-Feb-2019
+C0230,Rahul Clark,Male,62,chicago,North,Premium,18-Jul-2023
+C0231,Nora Hill,Female,36,Minneapolis,North,Premium,23-Aug-2019
+C0232,Daniel Hill,Male,58,New York,East,Regular,04-Sep-2022
+C0233,Mason Anderson,Male,62,New York,East,Regular,20-Apr-2021
+C0234,Sarah Adams,Female,65,Chicago,North,Regular,09-Mar-2020
+C0235,Kevin Wilson,Male,45,Atlanta,South,Premium,04-Aug-2020
+C0236,Nora Garcia,Female,62,Miami,South,New,27-Sep-2024
+C0237,Luis Hall,Male,62,Boston,East,New,30-Apr-2025
+C0238, kevin williams  ,Male,18,chicago,North,Regular,30-Jul-2023
+C0239,Leah Miller,Female,60,Los Angeles,West,Regular,12-Dec-2019
+C0240,Owen Thomas,Male,25,Chicago,North,Regular,14-Jan-2019
+C0241,Owen Kim,Male,26,New York,East,Regular,27-Feb-2021
+C0242,Omar Clark,Male,26,Houston,South,Regular,10-Feb-2022
+C0243,Omar Rodriguez,Male,28,Atlanta,South,Regular,11-Sep-2023
+C0244,Noah Miller,Male,22,Houston,South,New,16-Jan-2025
+C0245,Nora Walker,Female,25,New York,East,New,03-Feb-2024
+C0246,Anthony Adams,Male,37,Los Angeles,West,Premium,29-Mar-2022
+C0247,David Martin,Male,58,Detroit,North,New,23-Dec-2024
+C0248,Zoe Lee,Female,36,Philadelphia,East,Premium,09-Sep-2023
+C0249,David Young,Male,67,New York,East,Premium,19-Feb-2021
+C0250,Jennifer Williams,Female,30,Seattle,West,Regular,21-Mar-2023
+C0251,Linda Jackson,Female,61,Seattle,West,Premium,21-Jun-2021
+C0252,LUIS BAKER ,Male,60,Denver,West,Regular,16-Mar-2022
+C0253,Isabel Walker,Female,57,New York,East,Premium,23-Feb-2019
+C0254,Linda Wilson,Female,64,Houston,South,New,07-Jun-2024
+C0255,Sarah Nelson,Female,37,Philadelphia,East,Regular,16-Sep-2022
+C0256,Liam Wilson,Male,53,Philadelphia,East,Regular,23-Nov-2022
+C0257,Luis Thomas,Male,61,Boston,East,Regular,21-Nov-2023
+C0258,Omar Kim,Male,34,Chicago,North,Regular,25-Oct-2021
+C0259,Jessica Garcia,Female,54,CHICAGO,North,Regular,25-Mar-2019
+C0260,Isabel Anderson,Female,50,Seattle,West,Regular,17-Apr-2019
+C0261,Chloe Kim,Female,56,Los Angeles,West,Regular,01-Mar-2022
+C0262,Olivia Rodriguez,Female,22,Los Angeles,West,Regular,12-Oct-2023
+C0263,Olivia Green,Female,25,Philadelphia,East,Regular,03-Sep-2019
+C0264,Mary Clark,Female,57,Atlanta,South,New,20-Oct-2024
+C0265,Rahul Taylor,Male,60,Atlanta,South,Regular,04-Oct-2019
+C0266,JESSICA BROWN ,Female,38,minneapolis,North,New,11-Mar-2025
+C0267,olivia martin,Female,33,Chicago,North,Regular,11-Jul-2019
+C0268,Arjun Campbell,Male,54,Boston,East,Regular,06-Feb-2019
+C0269,Mary Adams,Female,61,Houston,South,Premium,17-Sep-2022
+C0270,CHLOE MITCHELL ,Female,21,New York,East,Regular,15-Apr-2020
+C0271,ASHLEY MILLER ,Female,36,Houston,South,New,26-Feb-2024
+C0272,Mason Anderson,Male,35,Los Angeles,West,New,31-Dec-2024
+C0273,Jason Mitchell,Male,37,Philadelphia,East,Regular,16-Oct-2021
+C0274,Leah Brown,Female,27,New York,East,New,05-Sep-2024
+C0275,Noah Walker,Male,26,Detroit,North,Regular,13-Dec-2020
+C0276,Liam Jackson,Male,61,New York,East,New,31-Mar-2024
+C0277,Ella Miller,Female,63,Seattle,West,New,18-Oct-2024
+C0278,James Jones,Male,47,Atlanta,South,Premium,28-Feb-2020
+C0279, william martinez  ,Male,32,Boston,East,Regular,17-Apr-2023
+C0280,Leah Patel,Female,46,Atlanta,South,Regular,20-Mar-2022
+C0281,isabel patel,Female,48,Houston,South,Regular,30-May-2022
+C0282,Lucas Thomas,Male,60,Los Angeles,West,Regular,01-Sep-2019
+C0283,Anthony Wright,Male,40,Chicago,North,Regular,07-Feb-2022
+C0284,Joshua Nelson,Male,33,PHILADELPHIA,East,Regular,02-Apr-2020
+C0285,Jennifer Williams,Female,39,Seattle,West,Premium,13-Mar-2022
+C0286,Ella Taylor,Female,55,Los Angeles,West,Regular,19-Nov-2020
+C0287,Ashley Lopez,Female,44,Detroit,North,Regular,06-Jul-2022
+C0288,Luis Jackson,Male,52,Detroit,North,Premium,23-Dec-2021
+C0289,Daniel Mitchell,Male,34,Boston,East,New,08-Apr-2025
+C0290,Ananya Hill,Female,70,Seattle,West,New,05-Feb-2025
+C0291,Aria Patel,Female,52,Minneapolis,North,New,01-Aug-2024
+C0292,William Baker,Male,33,Denver,West,Premium,10-Mar-2023
+C0293,Rahul Adams,Male,46,Minneapolis,North,New,21-May-2025
+C0294,Nora Nelson,Female,27,Houston,South,New,16-May-2025
+C0295,Hannah Green,Female,35,New York,East,Regular,22-Aug-2023
+C0296,Maria Kim,Female,61,HOUSTON,South,New,31-Aug-2024
+C0297,Lucas Sharma,Male,59,Detroit,North,Regular,23-Mar-2022
+C0298,Ananya Patel,Female,32,Chicago,North,Regular,13-Dec-2020
+C0299,Linda Martin,Female,59,Miami,South,Premium,20-Nov-2020
+C0300,Fatima Martin,Female,34,Minneapolis,North,Regular,01-May-2023
+C0301,David Smith,Male,64,Atlanta,South,Regular,13-Apr-2020
+C0302,Mason Wright,Male,59,Atlanta,South,Regular,03-Jan-2021
+C0303, noah patel  ,Male,57,NEW YORK,East,Regular,27-Jul-2022
+C0304,Jennifer Lewis,Female,24,Seattle,West,Regular,07-Feb-2023
+C0305,mason brown,Male,67,Denver,West,New,08-Jul-2024
+C0306,Jason Lewis,Male,52,Houston,South,New,16-Jan-2024
+C0307,Hannah Young,Female,61,Chicago,North,Regular,05-Jun-2020
+C0308,Sophia Nelson,Female,64,Houston,South,Regular,16-Oct-2023
+C0309,Matthew Moore,Male,66,Seattle,West,Premium,24-May-2022
+C0310,Rahul Walker,Male,64,Chicago,North,Regular,04-Jun-2022
+C0311,Fatima Taylor,Female,69,Philadelphia,East,Regular,27-Jan-2020
+C0312,Aria Walker,Female,22,Los Angeles,West,Premium,31-May-2020
+C0313,Mia Kim,Female,26,Houston,South,Regular,22-Apr-2019
+C0314,Rahul Anderson,Male,20,Detroit,North,New,04-Nov-2024
+C0315,Brandon Allen,Male,35,Minneapolis,North,Regular,18-Mar-2022
+C0316,Mason Baker,Male,42,CHICAGO,North,Regular,11-May-2020
+C0317,Luis Brown,Male,18,New York,East,New,07-Jun-2025
+C0318,Leah Campbell,Female,19,Los Angeles,West,New,14-Jul-2024
+C0319,Mason Taylor,Male,20,Minneapolis,North,Regular,11-Apr-2022
+C0320,ryan lee,Male,26,Chicago,North,Regular,13-Jun-2023
+C0321,robert martin,Male,19,Chicago,North,New,06-Mar-2024
+C0322,Chloe Lewis,Female,67,Denver,West,Regular,20-Oct-2019
+C0323,Rahul Davis,Male,61,Philadelphia,East,Regular,25-Mar-2021
+C0324, robert williams  ,Male,62,Seattle,West,Regular,24-Mar-2020
+C0325,Ryan Hernandez,Male,64,New York,East,Regular,03-May-2019
+C0326,Hannah Taylor,Female,19,Los Angeles,West,Regular,28-Aug-2020
+C0327,David King,Male,37,Houston,South,Regular,11-Sep-2023
+C0328,Owen Rodriguez,Male,42,Minneapolis,North,Regular,06-Mar-2020
+C0329,Lucas Green,Male,26,Los Angeles,West,Regular,18-Feb-2023
+C0330,Jason Smith,Male,40,Los Angeles,West,Regular,17-Jan-2022
+C0331,Emily Hernandez,Female,25,Denver,West,Regular,10-Jun-2019
+C0332,Ryan Wright,Male,60,New York,East,New,21-Jul-2025
+C0333,James Clark,Male,45,Chicago,North,Regular,09-Jun-2021
+C0334,Robert Wright,Male,42,Detroit,North,Regular,28-Oct-2021
+C0335,Liam Kim,Male,53,Chicago,North,New,02-May-2025
+C0336,Luis Walker,Male,67,Chicago,North,Regular,22-Sep-2023
+C0337,Ethan Rodriguez,Male,29,Detroit,North,Regular,10-Apr-2021
+C0338,Daniel Thomas,Male,20,Chicago,North,Regular,27-Feb-2021
+C0339,Robert Lopez,Male,22,Boston,East,New,04-Jun-2025
+C0340,Isabel Wilson,Female,67,Boston,East,New,11-May-2024
+C0341,Ryan Smith,Male,19,Philadelphia,East,Regular,25-May-2023
+C0342,Ella Lopez,Female,51,Detroit,North,Regular,05-Jun-2021
+C0343,James Lopez,Male,18,Atlanta,South,Regular,18-Jul-2020
+C0344,Grace Martinez,Female,67,New York,East,New,20-Jun-2025
+C0345,William Moore,Male,44,Houston,South,Regular,18-Feb-2020
+C0346,Daniel Allen,Male,28,Miami,South,Regular,28-Oct-2019
+C0347,Matthew Johnson,Male,28,Minneapolis,North,Regular,06-Nov-2022
+C0348,Nora Brown,Female,51,Philadelphia,East,Regular,19-Apr-2022
+C0349,Joshua Smith,Male,70,Philadelphia,East,Regular,21-May-2019
+C0350,Mary Nelson,Female,56,Detroit,North,Regular,09-Mar-2022
+C0351,Olivia Wilson,Female,58,Chicago,North,Regular,24-Dec-2021
+C0352,Owen Walker,Male,64,Boston,East,Premium,04-Aug-2023
+C0353,Aria Johnson,Female,52,Boston,East,Regular,09-Jul-2019
+C0354,Mason Green,Male,28,new york,East,Regular,21-Apr-2022
+C0355,Omar Hernandez,Male,51,Boston,East,Premium,29-Apr-2023
+C0356,Anthony Wilson,Male,23,Miami,South,New,18-Apr-2024
+C0357,Daniel Mitchell,Male,50,Minneapolis,North,Premium,29-Sep-2023
+C0358,Luis Adams,Male,68,Chicago,North,Premium,10-May-2021
+C0359,Luis Hall,Male,49,Denver,West,New,06-Aug-2024
+C0360,Fatima Hernandez,Female,51,Los Angeles,West,New,07-Dec-2024
+C0361,Andrew Nelson,Male,52,Chicago,North,Regular,19-Nov-2023
+C0362,Sarah Clark,Female,70,Chicago,North,Regular,30-Mar-2020
+C0363,Lucas Miller,Male,25,Detroit,North,Regular,16-Jul-2020
+C0364,David Davis,Male,45,Houston,South,New,12-Feb-2025
+C0365,Emily Allen,Female,51,Miami,South,Regular,02-Mar-2023
+C0366,mia williams,Female,34,CHICAGO,North,New,16-Dec-2024
+C0367, priya patel  ,Female,65,Denver,West,Regular,22-Mar-2021
+C0368,Ella Hall,Female,33,Denver,West,Regular,15-May-2021
+C0369,Michael Jones,Male,32,Houston,South,Regular,07-Dec-2023
+C0370,Priya Adams,Female,35,New York,East,Regular,22-Feb-2020
+C0371,Arjun Clark,Male,39,DETROIT,North,Regular,18-May-2021
+C0372,Owen Smith,Male,26,Boston,East,New,10-Sep-2024
+C0373,Zoe Anderson,Female,31,HOUSTON,South,Regular,24-Dec-2020
+C0374,Joshua Wilson,Male,69,Los Angeles,West,Regular,30-May-2022
+C0375,Matthew Rodriguez,Male,54,New York,East,New,22-May-2024
+C0376,Emma Martinez,Female,39,Minneapolis,North,Regular,26-Jan-2021
+C0377,Jessica Mitchell,Female,51,Philadelphia,East,Regular,17-Nov-2019
+C0378,Sophia Sharma,Female,27,Chicago,North,Premium,10-Mar-2019
+C0379,Ava Lee,Female,58,chicago,North,New,18-Sep-2024
+C0380,Michael Clark,Male,63,DETROIT,North,Regular,17-Sep-2020
+C0381,Jessica Jones,Female,42,New York,East,Regular,05-Feb-2021
+C0382,Leah Mitchell,Female,28,Los Angeles,West,Regular,19-Dec-2020
+C0383,Michael Moore,Male,44,philadelphia,East,New,09-Jun-2025
+C0384,Matthew Johnson,Male,20,New York,East,Regular,05-May-2019
+C0385,Sophia Taylor,Female,44,Minneapolis,North,Regular,26-Mar-2022
+C0386,Rahul Young,Male,39,Atlanta,South,Premium,01-Mar-2020
+C0387,Ava Sharma,Female,36,Miami,South,New,15-Mar-2024
+C0388,Ananya Hall,Female,60,Los Angeles,West,Regular,13-Sep-2023
+C0389,  Noah Jones,Male,67,Seattle,West,Regular,15-Apr-2022
+C0390, lucas nelson  ,Male,43,Atlanta,South,New,30-Apr-2024
+C0391,Ava Green,Female,52,Miami,South,Regular,07-Jan-2023
+C0392,Omar Rodriguez,Male,24,Seattle,West,New,15-Jan-2025
+C0393,Emma Rodriguez,Female,49,Chicago,North,Regular,18-Jan-2023
+C0394,Anthony Hill,Male,29,New York,East,Regular,29-Sep-2022
+C0395,SARAH LEWIS ,Female,59,Detroit,North,Premium,09-Nov-2021
+C0396,Isabel Clark,Female,32,Detroit,North,Regular,09-Feb-2023
+C0397,Jason Johnson,Male,50,Chicago,North,New,07-May-2024
+C0398,Maria Young,Female,50,Atlanta,South,Regular,16-Jun-2021
+C0399,Ava Patel,Female,37,Los Angeles,West,New,17-Jun-2024
+C0400,Mia Adams,Female,62,New York,East,Regular,12-Nov-2020
+C0401,Hannah Allen,Female,19,Denver,West,New,27-Mar-2024
+C0402,Rahul Jackson,Male,32,ATLANTA,South,Regular,24-Apr-2023
+C0403,Jessica Thomas,Female,39,Boston,East,New,17-Jul-2025
+C0404,Ella Wilson,Female,70,Los Angeles,West,Regular,12-Apr-2021
+C0405,Andrew Wilson,Male,44,Philadelphia,East,Regular,27-Jan-2021
+C0406,William Anderson,Male,48,Chicago,North,Regular,20-Oct-2022
+C0407,Emma Smith,Female,57,Chicago,North,Regular,05-Nov-2020
+C0408,Sarah Lee,Female,43,Minneapolis,North,Regular,04-Jan-2020
+C0409,Brandon Adams,Male,21,New York,East,Regular,17-Apr-2021
+C0410,Arjun Anderson,Male,55,Boston,East,Regular,02-Jun-2022
+C0411,Liam Allen,Male,51,CHICAGO,North,Premium,27-Oct-2020
+C0412,Olivia King,Female,38,Minneapolis,North,Regular,03-May-2022
+C0413,Robert Adams,Male,50,New York,East,New,15-Jan-2025
+C0414,David Moore,Male,43,Detroit,North,Regular,08-Jul-2021
+C0415,Robert Anderson,Male,62,Los Angeles,West,New,29-Jul-2025
+C0416, william taylor  ,Male,58,Philadelphia,East,New,11-Jun-2024
+C0417,Michael Hall,Male,23,Miami,South,Regular,28-Dec-2022
+C0418,Owen Nelson,Male,41,New York,East,Premium,30-Dec-2021
+C0419,James Hernandez,Male,52,Houston,South,Regular,06-Jan-2022
+C0420,Fatima Clark,Female,61,DETROIT,North,Regular,07-Sep-2020
+C0421,Fatima Campbell,Female,41,Los Angeles,West,Regular,21-Aug-2019
+C0422,Zoe Baker,Female,58,Minneapolis,North,Regular,21-Aug-2019
+C0423,Lucas Hill,Male,53,Boston,East,New,02-Feb-2025
+C0424,Kevin Clark,Male,49,Philadelphia,East,Regular,06-Jun-2021
+C0425,  Mia Sharma,Female,58,Atlanta,South,Regular,08-May-2019
+C0426,  Zoe Adams,Female,31,Minneapolis,North,New,21-Dec-2024
+C0427,James Green,Male,25,Miami,South,New,10-Jul-2024
+C0428,Mia Brown,Female,44,Detroit,North,Premium,01-Jul-2022
+C0429,priya nelson,Female,54,New York,East,Regular,18-Sep-2019
+C0430,Jason Thomas,Male,34,New York,East,Regular,28-Jan-2019
+C0431,Brandon Williams,Male,51,Miami,South,New,15-Jul-2024
+C0432, fatima jackson  ,Female,58,Minneapolis,North,Regular,02-Feb-2021
+C0433,Olivia Anderson,Female,35,MINNEAPOLIS,North,Regular,24-Jun-2022
+C0434,Ava Walker,Female,63,Minneapolis,North,New,21-May-2025
+C0435,Justin Smith,Male,51,Detroit,North,Regular,03-Nov-2020
+C0436,Olivia Rodriguez,Female,56,Los Angeles,West,New,17-Oct-2024
+C0437,Robert Campbell,Male,51,Chicago,North,Regular,05-Apr-2020
+C0438,Ethan Wilson,Male,54,Chicago,North,Premium,13-Dec-2019
+C0439,Chloe Lewis,Female,69,Philadelphia,East,New,05-Mar-2024
+C0440,Sophia Campbell,Female,27,Seattle,West,Premium,07-Apr-2019
+C0441,Isabel Jones,Female,32,Atlanta,South,New,11-May-2024
+C0442,  Mia Wilson,Female,30,Seattle,West,Regular,02-Dec-2020
+C0443,Robert Lopez,Male,59,Chicago,North,Regular,07-Jun-2022
+C0444,Luis Wilson,Male,36,Philadelphia,East,Premium,09-Mar-2023
+C0445,emily moore,Female,45,Boston,East,New,15-May-2025
+C0446,Daniel Campbell,Male,40,Denver,West,New,25-Dec-2024
+C0447,ZOE HALL ,Female,25,Los Angeles,West,Regular,03-Jun-2021
+C0448,Maria Miller,Female,25,Houston,South,Regular,24-Nov-2021
+C0449,Matthew Martin,Male,18,Philadelphia,East,New,05-Mar-2025
+C0450,Sarah Hernandez,Female,53,Philadelphia,East,Regular,05-Oct-2019
+C0451,Mary Thomas,Female,21,Los Angeles,West,Premium,09-Mar-2019
+C0452,Omar Young,Male,59,Houston,South,Regular,06-Sep-2020
+C0453,William Moore,Male,42,Atlanta,South,Premium,23-Oct-2020
+C0454,Lucas Clark,Male,37,Los Angeles,West,Regular,16-May-2021
+C0455,Robert Nguyen,Male,66,New York,East,Premium,04-Sep-2021
+C0456,Ella Baker,Female,49,Los Angeles,West,Regular,03-Dec-2019
+C0457,Luis Lewis,Male,50,Houston,South,Regular,22-Apr-2021
+C0458,Zoe Smith,Female,56,New York,East,New,03-Aug-2024
+C0459,Jessica Williams,Female,45,Boston,East,New,24-May-2025
+C0460,William Hill,Male,36,Boston,East,Regular,24-Mar-2020
+C0461,  Jessica Martin,Female,28,Chicago,North,Regular,18-Jan-2019
+C0462,Hannah Clark,Female,67,Miami,South,Regular,02-May-2023
+C0463,Andrew Lewis,Male,59,Minneapolis,North,Regular,31-Dec-2020
+C0464,Luis Nguyen,Male,57,New York,East,Regular,08-May-2023
+C0465,SARAH NGUYEN ,Female,41,Seattle,West,Premium,17-Nov-2021
+C0466, priya patel  ,Female,36,Chicago,North,New,13-May-2025
+C0467,Jessica Moore,Female,58,Chicago,North,Regular,07-Nov-2021
+C0468,Emma Smith,Female,48,Seattle,West,Regular,10-Aug-2021
+C0469,Maria Lewis,Female,40,Seattle,West,New,01-Sep-2024
+C0470,Mia Kim,Female,64,Los Angeles,West,Regular,01-Apr-2019
+C0471, emma hill  ,Female,59,Atlanta,South,Regular,01-Apr-2019
+C0472, jessica lopez  ,Female,60,Houston,South,New,06-Jun-2025
+C0473,Mia Wright,Female,64,Chicago,North,Premium,07-May-2023
+C0474,Owen Miller,Male,51,Denver,West,New,16-Jul-2025
+C0475,Mia Moore,Female,67,Atlanta,South,Regular,08-May-2023
+C0476,Arjun Patel,Male,31,Minneapolis,North,Regular,31-Aug-2021
+C0477,Hannah Smith,Female,26,Los Angeles,West,New,24-Jan-2025
+C0478,Liam Mitchell,Male,48,Los Angeles,West,Regular,21-Apr-2019
+C0479,Jennifer Taylor,Female,61,Houston,South,Regular,21-Jan-2020
+C0480,Omar Mitchell,Male,61,Seattle,West,Regular,01-May-2019
+C0481,Jason Anderson,Male,68,New York,East,Regular,17-Mar-2020
+C0482,Fatima Green,Female,31,Chicago,North,Regular,24-Jan-2020
+C0483,William Hill,Male,34,los angeles,West,Regular,17-Jun-2019
+C0484,  Ella Lopez,Female,66,Miami,South,Premium,04-May-2021
+C0485,Brandon Lopez,Male,33,Boston,East,Regular,24-Sep-2020
+C0486,Mason Garcia,Male,51,Houston,South,Regular,05-Feb-2019
+C0487,Lucas Anderson,Male,38,Los Angeles,West,Premium,07-Jun-2020
+C0488,Mia Campbell,Female,62,MIAMI,South,Regular,22-May-2020
+C0489,Mary Thomas,Female,55,Los Angeles,West,New,17-Mar-2025
+C0490,Ethan Clark,Male,60,Atlanta,South,Regular,05-Aug-2019
+C0491,Ava Lewis,Female,67,Atlanta,South,Regular,12-Nov-2021
+C0492, ava green  ,Female,25,Minneapolis,North,Regular,11-Aug-2022
+C0493,Linda Davis,Female,26,Los Angeles,West,New,16-Mar-2024
+C0494,Joshua Davis,Male,66,Chicago,North,Regular,27-Apr-2019
+C0495,Joshua Hall,Male,29,Seattle,West,New,12-Mar-2024
+C0496,Kevin Anderson,Male,30,Detroit,North,Regular,11-Dec-2023
+C0497,Matthew Clark,Male,34,Chicago,North,Regular,18-Aug-2023
+C0498,brandon johnson,Male,68,Chicago,North,New,17-Nov-2024
+C0499,Owen Brown,Male,40,Denver,West,New,24-Jul-2024
+C0500,Ethan Kim,Male,58,BOSTON,East,Regular,15-Oct-2021

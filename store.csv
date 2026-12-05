@@ -1,0 +1,13 @@
+Store ID,Store Name,City,Region,Store Type,Size (sq ft),Store Manager,Open Date
+S01,RC Chicago Loop,Chicago,North,Flagship,"32,000",Daniel Brooks,12-Mar-2016
+S02,RC Minneapolis Mall,Minneapolis,North,Standard,"18,000",Laura Chen,01-Jun-2018
+S03,RC Detroit Midtown,Detroit,North,Express,"8,000",Marcus Reed,15-Sep-2020
+S04,RC Houston Galleria,Houston,South,Standard,"19,500",Priya Nair,20-Apr-2017
+S05,RC Atlanta Peachtree,Atlanta,South,Standard,"17,000",Carlos Diaz,11-Feb-2019
+S06,RC Miami Beach,Miami,South,Express,"7,500",Sofia Alvarez,01-Jul-2024
+S07,RC NY Fifth Avenue,New York,East,Flagship,"35,000",Rachel Green,05-Nov-2015
+S08,RC Boston Back Bay,Boston,East,Standard,"16,500",Kevin O'Neil,08-Oct-2018
+S09,RC Philadelphia Center,Philadelphia,East,Express,"8,500",Aisha Thompson,17-May-2021
+S10,RC LA Downtown,Los Angeles,West,Flagship,"33,000",Ethan Park,22-Aug-2016
+S11,RC Seattle Waterfront,Seattle,West,Standard,"18,500",Hannah Larsen,29-Jul-2019
+S12,RC Denver Tech Center,Denver,West,Express,"9,000",Omar Haddad,10-Feb-2025
